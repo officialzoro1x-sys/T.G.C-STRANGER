@@ -1,0 +1,6 @@
+worker.js
+defaults.js
+wrangler.jsonc
+package.json
+README.txt
+.assetsignore
